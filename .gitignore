@@ -1,0 +1,11 @@
+# Files and directories created by pub
+.dart_tool/
+.packages
+build/
+# If you build the application, these will be created
+*.exe
+*.dll
+*.so
+*.dylib
+# Logs
+*.log
